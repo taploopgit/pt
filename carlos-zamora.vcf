@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Zamora;Carlos;;;
+FN:Carlos Zamora
+TITLE:Aspiring Software Engineer
+ORG:CETYS Universidad
+TEL;TYPE=CELL:6199472427
+EMAIL;TYPE=INTERNET:carlos10.zamora@gmail.com
+URL:https://proyectotocho.com/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/carloszamora08
+ADR;TYPE=WORK:;;;San Diego;California;;United States
+NOTE:He/Him
+END:VCARD
